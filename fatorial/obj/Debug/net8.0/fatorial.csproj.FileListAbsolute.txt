@@ -1,0 +1,14 @@
+/home/annas/Documentos/csharp-exercicios/fatorial/bin/Debug/net8.0/fatorial
+/home/annas/Documentos/csharp-exercicios/fatorial/bin/Debug/net8.0/fatorial.deps.json
+/home/annas/Documentos/csharp-exercicios/fatorial/bin/Debug/net8.0/fatorial.runtimeconfig.json
+/home/annas/Documentos/csharp-exercicios/fatorial/bin/Debug/net8.0/fatorial.dll
+/home/annas/Documentos/csharp-exercicios/fatorial/bin/Debug/net8.0/fatorial.pdb
+/home/annas/Documentos/csharp-exercicios/fatorial/obj/Debug/net8.0/fatorial.GeneratedMSBuildEditorConfig.editorconfig
+/home/annas/Documentos/csharp-exercicios/fatorial/obj/Debug/net8.0/fatorial.AssemblyInfoInputs.cache
+/home/annas/Documentos/csharp-exercicios/fatorial/obj/Debug/net8.0/fatorial.AssemblyInfo.cs
+/home/annas/Documentos/csharp-exercicios/fatorial/obj/Debug/net8.0/fatorial.csproj.CoreCompileInputs.cache
+/home/annas/Documentos/csharp-exercicios/fatorial/obj/Debug/net8.0/fatorial.dll
+/home/annas/Documentos/csharp-exercicios/fatorial/obj/Debug/net8.0/refint/fatorial.dll
+/home/annas/Documentos/csharp-exercicios/fatorial/obj/Debug/net8.0/fatorial.pdb
+/home/annas/Documentos/csharp-exercicios/fatorial/obj/Debug/net8.0/fatorial.genruntimeconfig.cache
+/home/annas/Documentos/csharp-exercicios/fatorial/obj/Debug/net8.0/ref/fatorial.dll
